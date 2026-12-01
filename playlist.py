@@ -28,6 +28,10 @@ def store_song(my_song):
         date = datetime.today()
     ))
 
+def remove_song(my_song):
+    if my_song in playlist:
+        playlist.remove(my_song)
+        
 @app.route('/', methods=['GET', 'POST'])
 def index():
     form = Playlist()
