@@ -34,6 +34,10 @@ def store_song(my_song):
         date = datetime.today()
     ))
 
+def remove_song(my_song):
+    if my_song in playlist:
+        playlist.remove(my_song)
+        
 def search_itunes(term, limit):
     endpoint = "https://itunes.apple.com/search"
     payload = {
